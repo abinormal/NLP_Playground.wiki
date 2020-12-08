@@ -1,4 +1,4 @@
-# Because it's interesting
+# Diving into the rabbit hole of NLP using Python because it's interesting
 
 Started by having a good look at the NLTK library since it's extensive and well documented.
 
